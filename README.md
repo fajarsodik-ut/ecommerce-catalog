@@ -1,5 +1,11 @@
 # Katalog E-Commerce
 
+## 🌐 Live Demo
+
+**[Lihat Demo →](https://ecomrerce-rakamin-catalog.netlify.app/)**
+
+Aplikasi sudah di-deploy dan dapat diakses secara online melalui Netlify.
+
 ## Deskripsi Proyek
 
 Proyek ini merupakan implementasi dari Final Task VIX Front End Core Initiative. Sebuah aplikasi web katalog e-commerce yang menampilkan produk-produk fashion dengan fitur pemilahan kategori pakaian pria dan wanita.
@@ -127,6 +133,14 @@ npm run lint
 ## Pengembangan
 
 Proyek ini dikembangkan sebagai bagian dari Virtual Internship Experience (VIX) Front End di Core Initiative. Tujuan utamanya adalah membuat katalog e-commerce yang interaktif dan responsif dengan mengimplementasikan best practices dalam pengembangan front-end.
+
+## 🚀 Deployment
+
+Aplikasi ini di-deploy menggunakan Netlify dengan continuous deployment dari repository GitHub.
+
+- **Live URL**: [https://ecomrerce-rakamin-catalog.netlify.app/](https://ecomrerce-rakamin-catalog.netlify.app/)
+- **Platform**: Netlify
+- **Auto Deploy**: Setiap push ke branch `main` akan otomatis ter-deploy
 
 ## Penulis
 
